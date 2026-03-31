@@ -1,0 +1,12 @@
+.env
+.idea/
+
+# Build output
+bin/
+dist/
+*.exe
+*.test
+
+# OS
+.DS_Store
+Thumbs.db
